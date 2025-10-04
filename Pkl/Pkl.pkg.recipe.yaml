@@ -31,7 +31,6 @@ Process:
             user: root
         id: "com.apple.pkl"
         version: "%version%"
-        options: purge_ds_store
         pkgdir: "%RECIPE_CACHE_DIR%"
       pkgname: "%NAME%-%ARCH%-%version%"
 
